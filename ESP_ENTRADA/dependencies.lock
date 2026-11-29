@@ -1,0 +1,21 @@
+dependencies:
+  espressif/esp-zigbee-lib:
+    component_hash: 2c8fa6465ad1e1cceb506adcd031af1619ba7d98ce190f21816a0af6cecbfdb4
+    dependencies:
+    - name: idf
+      version: '>=5.0'
+    source:
+      git: https://github.com/espressif/esp-zigbee-sdk.git
+      path: components/esp-zigbee-lib
+      type: git
+    version: 826680b2036f846a485598870e7d6ded1b239133
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+direct_dependencies:
+- espressif/esp-zigbee-lib
+- idf
+manifest_hash: bed5133f89003258651fb4ceae4e88ab7797d1543afb9bbd81c808710702c25d
+target: esp32c6
+version: 3.0.0
