@@ -1,0 +1,7 @@
+dependencies:
+  idf:
+    version: ">=5.3"
+  espressif/esp-zigbee-lib:
+    git: https://github.com/espressif/esp-zigbee-sdk.git
+    path: components/esp-zigbee-lib
+    version: 826680b2036f846a485598870e7d6ded1b239133
