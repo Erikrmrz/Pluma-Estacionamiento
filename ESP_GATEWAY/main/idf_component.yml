@@ -1,0 +1,6 @@
+dependencies:
+  # En ESP-IDF 6.x el cliente MQTT ya no viene dentro de IDF: se descarga como componente.
+  # Fijado al commit exacto verificado (esp-mqtt 1.1.0).
+  espressif/mqtt:
+    git: https://github.com/espressif/esp-mqtt.git
+    version: 9843e092058e02d47bd9f8328db8c617dcf82b86

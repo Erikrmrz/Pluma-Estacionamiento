@@ -1,0 +1,41 @@
+menu "Pluma Gateway (N1)"
+
+    config PLUMA_WIFI_SSID
+        string "Wi-Fi SSID por defecto (se puede cambiar por BLE)"
+        default ""
+
+    config PLUMA_WIFI_PASS
+        string "Wi-Fi contrasena por defecto (se puede cambiar por BLE)"
+        default ""
+
+    config PLUMA_MQTT_URI
+        string "URI del broker MQTT (mqtts://host:8883)"
+        default "mqtts://CAMBIAR.s1.eu.hivemq.cloud:8883"
+
+    config PLUMA_MQTT_USER
+        string "Usuario MQTT"
+        default ""
+
+    config PLUMA_MQTT_PASS
+        string "Contrasena MQTT"
+        default ""
+
+    config PLUMA_TOPIC_ROOT
+        string "Raiz de los topics MQTT"
+        default "pluma/itsur"
+
+    config PLUMA_CAPACITY
+        int "Capacidad del estacionamiento (cajones)"
+        default 50
+        range 1 9999
+
+    config PLUMA_BLE_NAME
+        string "Nombre BLE"
+        default "Pluma-GW"
+
+    config PLUMA_BLE_PASSKEY
+        int "Passkey de emparejamiento BLE (6 digitos)"
+        default 123456
+        range 0 999999
+
+endmenu
